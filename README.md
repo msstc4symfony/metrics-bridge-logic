@@ -19,12 +19,7 @@ Symfony 8.x needs PHP 8.4; on PHP 8.2 and 8.3 Composer installs Symfony 7.4.
 
 ## Installation
 
-The packages are not on Packagist yet, so register their GitHub repositories first:
-
 ```sh
-composer config repositories.msstc4symfony-logic vcs https://github.com/msstc4symfony/logic-bundle
-composer config repositories.msstc4symfony-metrics vcs https://github.com/msstc4symfony/metrics-bundle
-composer config repositories.msstc4symfony-metrics-bridge-logic vcs https://github.com/msstc4symfony/metrics-bridge-logic
 composer require msstc4symfony/metrics-bridge-logic
 ```
 
@@ -83,7 +78,7 @@ dashboards rely on). The collector, the middleware and the compiler pass are `@i
 
 ## Local development
 
-`composer-ci.json` installs logic-bundle and metrics-bundle from their GitHub repositories; metrics-bundle needs ext-redis.
+`composer-ci.json` installs logic-bundle and metrics-bundle; metrics-bundle needs ext-redis.
 
 ```sh
 make install-ci                        # composer-ci.json profile with every CI tool
