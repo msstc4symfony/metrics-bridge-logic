@@ -51,7 +51,6 @@
     "phpunit/phpunit": ">=11.0",
     "promphp/prometheus_client_php": "^2.13",
     "rector/rector": "^2.1",
-    "roave/backward-compatibility-check": "^8.20",
     "roave/security-advisories": "dev-latest",
     "symfony/filesystem": "^7.4|^8.0",
     "symfony/framework-bundle": "^7.4|^8.0",
